@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Java Fresher ATS Resume Guide</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="topnav">
+  <span class="nav-logo">ATS · FRESHER</span>
+  <div class="nav-links">
+    <button class="nav-link" data-target="s1">Format</button>
+    <button class="nav-link" data-target="s2">Structure</button>
+    <button class="nav-link" data-target="s3">Summary</button>
+    <button class="nav-link" data-target="s4">Keywords</button>
+    <button class="nav-link" data-target="s5">Projects</button>
+    <button class="nav-link" data-target="s6">Education</button>
+    <button class="nav-link" data-target="s7">Checklist</button>
+  </div>
+  <div class="nav-right">
+    <button class="theme-btn" id="themeBtn">☀ Light</button>
+    Score: <span id="navScore" style="color:var(--accent4)">0%</span>
+  </div>
+</nav>
+
+<div id="scroll-bar"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div id="particles"></div>
+  <div class="badge">ATS RESUME GUIDE · JAVA FRESHER</div>
+  <h1>Build a resume that<br><span>beats the bots</span></h1>
+  <p class="hero-sub">Step-by-step interactive guide to writing an ATS-optimized Java developer resume — keywords, format, score simulator & bullet generator included.</p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-num" id="c1" data-target="75">0</div><div class="hstat-label">% resumes filtered by ATS</div></div>
+    <div class="hstat"><div class="hstat-num" id="c2" data-target="7">0</div><div class="hstat-label">seconds recruiters spend</div></div>
+    <div class="hstat"><div class="hstat-num" id="c3" data-target="29">0</div><div class="hstat-label">fresher keywords inside</div></div>
+    <div class="hstat"><div class="hstat-num" id="c4" data-target="7">0</div><div class="hstat-label">steps to ATS success</div></div>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- STEP 1 -->
+<div class="step" id="s1">
+  <div class="step-header">
+    <span class="step-num">STEP 01</span>
+    <div><div class="step-title">Choose the right file format</div><div class="step-desc">ATS systems parse your resume — wrong format = invisible</div></div>
+  </div>
+  <div class="format-grid">
+    <div class="fc good"><div class="fc-lbl good">✓ Use this</div><div class="fc-txt"><strong style="color:#e0e0f0">.docx (Word)</strong><br>Best ATS compatibility. Easy to parse. Most recruiters prefer it.</div></div>
+    <div class="fc good"><div class="fc-lbl good">✓ Also fine</div><div class="fc-txt"><strong style="color:#e0e0f0">.pdf (simple layout)</strong><br>OK if no columns or tables. Use only plain single-column PDFs.</div></div>
+    <div class="fc bad"><div class="fc-lbl bad">✗ Avoid</div><div class="fc-txt"><strong style="color:#e0e0f0">Tables, columns, text boxes</strong><br>ATS reads these out of order or skips them entirely.</div></div>
+    <div class="fc bad"><div class="fc-lbl bad">✗ Avoid</div><div class="fc-txt"><strong style="color:#e0e0f0">Fancy graphics, icons, images</strong><br>ATS cannot read images. Your contact info may vanish.</div></div>
+  </div>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 2 -->
+<div class="step" id="s2">
+  <div class="step-header">
+    <span class="step-num">STEP 02</span>
+    <div><div class="step-title">Structure your resume in the right order</div><div class="step-desc">ATS and recruiters both scan top-to-bottom. Section order matters.</div></div>
+  </div>
+  <div class="section-block">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent2)">RECOMMENDED SECTION ORDER</span></div>
+    <div class="sb-body">
+      <ul class="rule-list">
+        <li><span><strong style="color:#e0e0f0">1. Contact Info</strong> — Name, phone, email, LinkedIn, GitHub, city</span></li>
+        <li><span><strong style="color:#e0e0f0">2. Professional Summary</strong> — 2–3 lines with top keywords</span></li>
+        <li><span><strong style="color:#e0e0f0">3. Technical Skills</strong> — All your keywords in plain text</span></li>
+        <li><span><strong style="color:#e0e0f0">4. Projects</strong> — Most important for freshers (before education)</span></li>
+        <li><span><strong style="color:#e0e0f0">5. Education</strong> — Degree, college, year, CGPA</span></li>
+        <li><span><strong style="color:#e0e0f0">6. Certifications</strong> — Java, Spring Boot, AWS certs</span></li>
+        <li><span><strong style="color:#e0e0f0">7. Internships / Training</strong> — Even short ones count</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="tip-box"><strong>Tip:</strong> Keep the resume to 1 page. Recruiters spend 7–10 seconds on a fresher resume.</div>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 3 -->
+<div class="step" id="s3">
+  <div class="step-header">
+    <span class="step-num">STEP 03</span>
+    <div><div class="step-title">Write your Professional Summary</div><div class="step-desc">First thing ATS and recruiters read — pack it with keywords</div></div>
+  </div>
+  <div class="code-block" id="cb1">
+<button class="cb-copy" onclick="copyBlock('cb1')">copy</button><span class="hl-y">// Template</span>
+<span class="hl-g">Fresher Java Developer</span> with strong foundation in <span class="hl-b">Core Java, OOP, and Spring Boot</span>.
+Experienced in building <span class="hl-b">REST APIs</span> using <span class="hl-b">Spring MVC</span> and managing data with
+<span class="hl-b">MySQL and Hibernate/JPA</span>. Familiar with <span class="hl-b">Git, Maven, and Agile</span> methodology.
+Passionate about writing clean, scalable code and eager to contribute to
+<span class="hl-g">backend Java development</span> in a growth-driven team.
+
+<span class="hl-y">// Keywords used ↑</span>
+<span class="hl-r">Java · OOP · Spring Boot · REST APIs · Spring MVC · MySQL
+Hibernate · JPA · Git · Maven · Agile · Backend Development</span></div>
+  <div class="tip-box"><strong>Rule:</strong> Mirror the job description exactly — if JD says "Spring Boot" don't write "Spring framework".</div>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 4 – Keywords + ATS Simulator -->
+<div class="step" id="s4">
+  <div class="step-header">
+    <span class="step-num">STEP 04</span>
+    <div><div class="step-title">Technical Skills — click any keyword to copy</div><div class="step-desc">Select all that apply, then test your resume in the ATS Simulator below</div></div>
+  </div>
+
+  <div class="section-block">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent)">CORE JAVA</span><button class="cb-copy" style="position:static" onclick="copyCat('kc1')">copy all</button></div>
+    <div class="sb-body"><div class="kw-grid" id="kc1">
+      <div class="kw" onclick="cpkw(this)">Java 8/11</div><div class="kw" onclick="cpkw(this)">OOP / OOPS</div>
+      <div class="kw" onclick="cpkw(this)">Collections</div><div class="kw" onclick="cpkw(this)">Multithreading</div>
+      <div class="kw" onclick="cpkw(this)">Exception Handling</div><div class="kw" onclick="cpkw(this)">Streams API</div>
+      <div class="kw" onclick="cpkw(this)">Lambda Expressions</div><div class="kw" onclick="cpkw(this)">Generics</div>
+      <div class="kw" onclick="cpkw(this)">Design Patterns</div><div class="kw" onclick="cpkw(this)">Data Structures</div>
+    </div></div>
+  </div>
+
+  <div class="section-block" style="margin-top:8px">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent2)">FRAMEWORKS & APIs</span><button class="cb-copy" style="position:static" onclick="copyCat('kc2')">copy all</button></div>
+    <div class="sb-body"><div class="kw-grid" id="kc2">
+      <div class="kw" onclick="cpkw(this)">Spring Boot</div><div class="kw" onclick="cpkw(this)">Spring MVC</div>
+      <div class="kw" onclick="cpkw(this)">Spring Security</div><div class="kw" onclick="cpkw(this)">REST APIs</div>
+      <div class="kw" onclick="cpkw(this)">Hibernate</div><div class="kw" onclick="cpkw(this)">JPA</div>
+      <div class="kw" onclick="cpkw(this)">JDBC</div><div class="kw" onclick="cpkw(this)">Maven</div>
+      <div class="kw" onclick="cpkw(this)">Gradle</div>
+    </div></div>
+  </div>
+
+  <div class="section-block" style="margin-top:8px">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent4)">DATABASE & TOOLS</span><button class="cb-copy" style="position:static" onclick="copyCat('kc3')">copy all</button></div>
+    <div class="sb-body"><div class="kw-grid" id="kc3">
+      <div class="kw" onclick="cpkw(this)">MySQL</div><div class="kw" onclick="cpkw(this)">PostgreSQL</div>
+      <div class="kw" onclick="cpkw(this)">MongoDB</div><div class="kw" onclick="cpkw(this)">SQL</div>
+      <div class="kw" onclick="cpkw(this)">Git</div><div class="kw" onclick="cpkw(this)">GitHub</div>
+      <div class="kw" onclick="cpkw(this)">Postman</div><div class="kw" onclick="cpkw(this)">Linux</div>
+      <div class="kw" onclick="cpkw(this)">Docker</div><div class="kw" onclick="cpkw(this)">IntelliJ IDEA</div>
+    </div></div>
+  </div>
+
+  <div class="section-block" style="margin-top:8px">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent3)">TESTING & METHODOLOGY</span><button class="cb-copy" style="position:static" onclick="copyCat('kc4')">copy all</button></div>
+    <div class="sb-body"><div class="kw-grid" id="kc4">
+      <div class="kw" onclick="cpkw(this)">JUnit 5</div><div class="kw" onclick="cpkw(this)">Mockito</div>
+      <div class="kw" onclick="cpkw(this)">Unit Testing</div><div class="kw" onclick="cpkw(this)">Agile</div>
+      <div class="kw" onclick="cpkw(this)">Scrum</div><div class="kw" onclick="cpkw(this)">TDD</div>
+      <div class="kw" onclick="cpkw(this)">JIRA</div>
+    </div></div>
+  </div>
+
+  <div class="tip-box" style="margin-top:12px"><strong>Skills line for resume:</strong> <span style="font-family:var(--mono);font-size:11.5px;color:#e0e0f0">Languages: Java 8/11 | Frameworks: Spring Boot, Hibernate, JPA | Databases: MySQL, MongoDB | Tools: Git, Maven, Docker</span></div>
+
+  <!-- ATS SIMULATOR -->
+  <div class="ats-box" style="margin-top:1.5rem;">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent4)">⚡ ATS SCORE SIMULATOR</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted)">paste resume text → analyze</span></div>
+    <div class="ats-score-ring">
+      <div class="ring-wrap">
+        <svg width="100" height="100" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" r="42" fill="none" stroke="#2c2c32" stroke-width="8"/>
+          <circle id="ringCircle" cx="50" cy="50" r="42" fill="none" stroke="#f5c842" stroke-width="8"
+            stroke-dasharray="263.9" stroke-dashoffset="263.9" stroke-linecap="round" style="transition:stroke-dashoffset .7s ease,stroke .4s;"/>
+        </svg>
+        <div class="ring-val"><span id="atsNum">0</span>%</div>
+      </div>
+      <div class="ring-info">
+        <div class="ring-label">MATCH RATE</div>
+        <div class="ring-msg" id="atsMsg">Paste your resume text below and click Analyze to see your ATS keyword match rate.</div>
+      </div>
+    </div>
+    <div class="ats-body">
+      <textarea class="ats-ta" id="atsTa" placeholder="Paste your full resume text here..."></textarea>
+      <button class="ats-btn" onclick="runATS()">▶ Analyze ATS Score</button>
+      <div id="atsResult"></div>
+    </div>
+  </div>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 5 – Projects + Bullet Generator -->
+<div class="step" id="s5">
+  <div class="step-header">
+    <span class="step-num">STEP 05</span>
+    <div><div class="step-title">Write strong project bullet points</div><div class="step-desc">Projects = your work experience as a fresher. Make every line count.</div></div>
+  </div>
+  <div class="format-grid">
+    <div class="fc bad"><div class="fc-lbl bad">✗ Weak bullet</div><div class="fc-txt">"Made a student management system using Java and database."</div></div>
+    <div class="fc good"><div class="fc-lbl good">✓ Strong bullet</div><div class="fc-txt">"Built a <strong style="color:#e0e0f0">REST API-based</strong> student system using <strong style="color:#e0e0f0">Spring Boot, JPA, and MySQL</strong>; reduced data fetch time by <strong style="color:#e0e0f0">40%</strong> using query optimization."</div></div>
+  </div>
+  <div class="code-block" id="cb2" style="margin-top:12px">
+<button class="cb-copy" onclick="copyBlock('cb2')">copy</button><span class="hl-y">// Formula: Action verb + what you built + technologies + result</span>
+
+• Developed a <span class="hl-b">Spring Boot REST API</span> for an e-commerce backend with
+  <span class="hl-b">JWT authentication</span> and <span class="hl-b">MySQL</span> for data persistence.
+
+• Designed <span class="hl-b">Hibernate ORM</span> entities with <span class="hl-b">JPA</span> relationships,
+  reducing manual SQL queries by <span class="hl-r">60%</span>.
+
+• Wrote <span class="hl-b">JUnit 5</span> unit tests achieving <span class="hl-r">85% code coverage</span>
+  using <span class="hl-b">Mockito</span> for service layer mocking.
+
+• Containerized the app using <span class="hl-b">Docker</span> and managed source
+  code on <span class="hl-b">GitHub</span> following <span class="hl-b">Agile/Scrum</span> practices.</div>
+
+  <!-- BULLET GENERATOR -->
+  <div class="gen-box">
+    <div class="sb-head"><span class="sb-label" style="color:var(--accent)">✦ PROJECT BULLET GENERATOR</span><span style="font-family:var(--mono);font-size:11px;color:var(--muted)">auto-generates ATS-ready bullet</span></div>
+    <div class="gen-body">
+      <div class="gen-row">
+        <select class="gen-sel" id="gVerb">
+          <option>Developed</option><option>Built</option><option>Designed</option>
+          <option>Implemented</option><option>Integrated</option><option>Optimized</option>
+          <option>Deployed</option><option>Architected</option>
+        </select>
+        <input class="gen-inp" id="gProj" placeholder="project name (e.g. student portal)">
+      </div>
+      <div class="gen-row">
+        <select class="gen-sel" id="gT1">
+          <option>Spring Boot</option><option>Spring MVC</option><option>Java 8</option>
+          <option>Hibernate</option><option>REST APIs</option><option>Spring Security</option>
+        </select>
+        <select class="gen-sel" id="gT2">
+          <option>MySQL</option><option>JPA</option><option>MongoDB</option>
+          <option>PostgreSQL</option><option>Redis</option><option>JDBC</option>
+        </select>
+      </div>
+      <div class="gen-row">
+        <select class="gen-sel" id="gExtra">
+          <option>Git and Maven</option><option>Docker</option>
+          <option>JUnit 5 and Mockito</option><option>Agile/Scrum methodology</option>
+          <option>GitHub Actions CI/CD</option><option>Postman for API testing</option>
+        </select>
+        <input class="gen-inp" id="gImpact" type="number" min="5" max="99" value="40" placeholder="impact % (e.g. 40)">
+      </div>
+      <button class="gen-btn" onclick="generateBullet()">✦ Generate Bullet Point</button>
+      <div class="gen-out" id="genOut"><span style="color:var(--muted);font-style:italic;font-size:13px;">Your ATS-ready bullet will appear here...</span>
+        <button class="gen-cp" id="genCp">copy</button>
+      </div>
+    </div>
+  </div>
+
+  <ul class="rule-list" style="margin-top:16px">
+    <li>Action verbs: Developed, Designed, Implemented, Built, Integrated, Optimized, Deployed</li>
+    <li>Include GitHub link for every project directly in the resume</li>
+    <li>Add 2–3 projects minimum — one backend API, one CRUD app, one with DB</li>
+  </ul>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 6 -->
+<div class="step" id="s6">
+  <div class="step-header">
+    <span class="step-num">STEP 06</span>
+    <div><div class="step-title">Education & Certifications</div><div class="step-desc">Keep it clean — ATS needs exact formatting</div></div>
+  </div>
+  <div class="code-block" id="cb3">
+<button class="cb-copy" onclick="copyBlock('cb3')">copy</button><span class="hl-y">// Education format</span>
+<span class="hl-g">Bachelor of Engineering</span> — Computer Science
+XYZ College of Engineering, Hyderabad
+<span class="hl-b">2021 – 2025 | CGPA: 8.2 / 10</span>
+
+<span class="hl-y">// Certifications</span>
+• <span class="hl-b">Java SE 11 Developer</span> — Oracle (1Z0-819)
+• <span class="hl-b">AWS Cloud Practitioner</span> — Amazon
+• <span class="hl-b">Spring Boot Masterclass</span> — Udemy
+• <span class="hl-b">InfyTQ Java Certified</span> — Infosys</div>
+  <div class="tip-box"><strong>Tip for TCS/Infosys/Wipro:</strong> InfyTQ certification and AMCAT scores are highly valued. Add them if you have them.</div>
+</div>
+<div class="divider"></div>
+
+<!-- STEP 7 -->
+<div class="step" id="s7">
+  <div class="step-header">
+    <span class="step-num">STEP 07</span>
+    <div><div class="step-title">Final ATS checklist before sending</div><div class="step-desc">Tick every box — your readiness score updates live</div></div>
+  </div>
+  <ul class="checklist" id="checklist">
+    <li><div class="chk" onclick="tick(this)"></div><span>Single-column layout — no tables, columns, or text boxes</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Saved as .docx or plain .pdf (not image-based)</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Name, email, phone, LinkedIn, GitHub in contact section</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Professional summary has at least 5 core keywords</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Skills listed as plain text (not bar/graph format)</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Each project has 2–3 keyword-rich bullet points</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Keywords match exact phrasing from the job description</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>No spelling errors (ATS matches exact strings)</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Font is standard: Calibri, Arial, Times New Roman, or Georgia</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Resume is 1 page max</span></li>
+    <li><div class="chk" onclick="tick(this)"></div><span>Tested on Jobscan or Resume Worded ATS checker</span></li>
+  </ul>
+  <div class="prog-wrap">
+    <div class="prog-labels"><span>Resume Readiness</span><span id="chkLabel">0 / 11 complete</span></div>
+    <div class="prog-track"><div class="prog-fill" id="chkFill"></div></div>
+  </div>
+  <div class="warn-box" style="margin-top:16px"><strong>Never do this:</strong> Don't paste keywords in white text. Modern ATS flags keyword stuffing and auto-rejects.</div>
+</div>
+
+</div><!-- /container -->
+
+<div id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</div>
+<div class="toast" id="toast"></div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

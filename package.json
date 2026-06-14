@@ -1,0 +1,12 @@
+{
+  "name": "resumebuilder",
+  "version": "1.0.0",
+  "description": "html,css,js",
+  "license": "ISC",
+  "author": "vishal kumar",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
